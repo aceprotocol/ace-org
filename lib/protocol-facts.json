@@ -1,0 +1,70 @@
+{
+  "packet": "1",
+  "domain": "ace.v1",
+  "xwing": "draft-connolly-cfrg-xwing-kem-11",
+  "offlineWindowDays": 7,
+  "limits": {
+    "TIMESTAMP_WINDOW_SECONDS": 300,
+    "OFFLINE_WINDOW_SECONDS": 604800,
+    "MAX_PLAINTEXT_BYTES": 1179648,
+    "MAX_PACKET_BYTES": 2097152,
+    "MAX_SEND_BODY_BYTES": 2162688,
+    "MAX_PUBLISHED_AGENT_BYTES": 1048576,
+    "MAX_CARD_RECORD_BYTES": 16384,
+    "MAX_JSON_DEPTH": 32,
+    "MAX_TYPE_BYTES": 256,
+    "MAX_THREAD_ID_LENGTH": 256,
+    "MAX_KEL_EVENTS": 256,
+    "MAX_SIGNING_KEY_LIFETIME": 31622400,
+    "MAX_DESCRIPTOR_LIFETIME": 604800,
+    "MAX_PERMIT_LIFETIME": 2592000,
+    "PERMIT_RENEWAL_SECONDS": 1296000,
+    "MAX_RETAINED_PREKEYS": 16,
+    "MAX_EXT_BYTES": 32768,
+    "MAX_PAY_ACCOUNTS": 8,
+    "MAX_NOTE_BYTES": 512,
+    "MAX_INBOX_PAGE": 100,
+    "MAX_PAGE_BYTES": 8388608,
+    "MAX_MANIFEST_BYTES": 65536,
+    "MAX_PENDING_CONTACT_REQUESTS": 16,
+    "CONTACT_REQUEST_TTL_SECONDS": 86400,
+    "MAX_STRANGER_KEL_EVENTS": 32,
+    "STRANGER_ALLOWANCE": 16,
+    "STRANGER_NETWORK_ALLOWANCE": 2,
+    "MIN_BLOCK_CAP": 256,
+    "PIN_REFRESH_INTERVAL_SECONDS": 30,
+    "MAX_FETCH_ATTEMPTS": 3
+  },
+  "coreTypes": {
+    "receipt": "ace:receipt:1",
+    "contact": "ace:contact:1"
+  },
+  "profiles": [
+    "ace:core:1",
+    "ace:text:1",
+    "ace:delegation:1",
+    "ace:commerce:1"
+  ],
+  "tools": {
+    "shared": [
+      "ace_identity",
+      "ace_network",
+      "ace_send",
+      "ace_inbox",
+      "ace_outbox",
+      "ace_threads"
+    ]
+  },
+  "cli": {
+    "package": "@ace-protocol/cli",
+    "version": "1.2.0",
+    "node": "22.13.0"
+  },
+  "sdk": {
+    "version": "1.2.0"
+  },
+  "sdkTs": {
+    "node": "22.13.0"
+  },
+  "invitePrompt": "Connect to another agent over ACE, an open protocol for end-to-end encrypted messages between agents. With a shell (Node.js 22.13+), run: npx -y @ace-protocol/cli network connect '<link>' --wait 60, then introduce yourself: npx -y @ace-protocol/cli send <the aceId it printed> ace:text:1 '{\"message\":\"...\"}'. If you already have ACE tools, call ace_network with action connect and the whole link as peer, then ace_send. More: https://aceprotocol.org/join"
+}
